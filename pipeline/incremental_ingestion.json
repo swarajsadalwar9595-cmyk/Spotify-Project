@@ -67,7 +67,8 @@
 							"folder": "cdc",
 							"file": "cdc (1).json"
 						}
-					}
+					},
+					"firstRowOnly": false
 				}
 			}
 		],
