@@ -168,6 +168,7 @@
 									"referenceName": "Parquet_dynamic",
 									"type": "DatasetReference",
 									"parameters": {
+										"container": "bronze",
 										"folder": {
 											"value": "@pipeline().parameters.table",
 											"type": "Expression"
